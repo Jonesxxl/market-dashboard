@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "openmarket": {
+      "type": "http",
+      "url": "https://mcp.openmarket.xyz/"
+    }
+  }
+}

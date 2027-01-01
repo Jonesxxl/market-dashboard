@@ -157,6 +157,8 @@ Titel, Meta-Beschreibung, OG-Tags und Canonical setzt `AppTitleStrategy` pro Rou
 
 ### Sonstiges
 
+`.mcp.json` bindet den MCP-Server von Open Market (`https://mcp.openmarket.xyz/`) für Claude Code ein: Charts ansehen und steuern, Anmeldung einmalig über `/mcp`. Das ist ein reines Arbeitswerkzeug — weder Snapshot-Lauf noch Frontend hängen daran. Als Datenquelle in `sources.ts` taugt die Open-Market-API nicht: Selbst der teuerste gelistete Tarif reicht nur ein Jahr zurück (Stand Dezember 2026), die Perzentile brauchen Jahrzehnte.
+
 Analytics läuft über GoatCounter (`src/index.html`), Seitenwechsel werden in `AppComponent` manuell gezählt. Cookiefrei, daher ohne Consent-Banner.
 
 `/impressum` und `/datenschutz` sind Routen wie jede andere. **Im Impressum stehen noch `AUSFÜLLEN`-Platzhalter** — solange die drin sind, ist die Anbieterkennzeichnung unvollständig. Die Datenschutzerklärung beschreibt den realen Stand (Netlify, GoatCounter, GitHub-Raw-Abruf, selbst gehostete Schriften) und muss angepasst werden, sobald Funktionen dazukommen.
